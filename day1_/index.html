@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WS Satria Nugraha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="card">
+      <header class="header">
+        <h1 class="title">Wallet AVAX</h1>
+      </header>
+
+      <button class="btn" id="connectBtn" type="button">
+        <span class="btnCon" aria-hidden="true"></span>
+        Connect Wallet
+      </button>
+
+      <div class="status-box" role="status" aria-live="polite">
+        <div class="row">
+          <span class="label">Status</span>
+          <span id="status" class="value">Not connected</span>
+        </div>
+        <div class="row">
+          <span class="label">Wallet Address</span>
+          <span id="address" class="value mono">-</span>
+        </div>
+        <div class="row">
+          <span class="label">Name | NIM</span>
+          <span class="value mono">Satria Nugraha | 241011400383</span>
+        </div>
+        <div class="row">
+          <span class="label">Network</span>
+          <span id="network" class="value">-</span>
+        </div>
+        <div class="row">
+          <span class="label">Balance</span>
+          <span id="balance" class="value"><span class="mono">-</span> AVAX</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
